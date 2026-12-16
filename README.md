@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Akademika: Sistem Informasi Akademik
 
-## Getting Started
+Aplikasi web demo portal akademik "Universitas Nusantara Digital", dibuat dengan Next.js (App Router) sebagai luaran Praktikum Pemrograman Web.
 
-First, run the development server:
+## 1. Fitur Utama
+- Halaman login dengan pilihan peran Mahasiswa/Dosen (demo, tanpa verifikasi)
+- Ringkasan akademik: IPK, SKS, status registrasi, UKT, jadwal, dan pengumuman
+- Pengisian KRS dengan batas 24 SKS dan pengecekan kuota
+- KHS dan transkrip dengan filter semester serta perhitungan IPS/IPK
+- Jadwal kuliah mingguan
+- Data mahasiswa dengan pencarian
+- Input nilai dosen
+- Mode gelap/terang dan tampilan responsif
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 2. Tech Stack
+- Next.js 16, React 19, TypeScript
+- Tailwind CSS 4, Radix UI, shadcn/ui, Lucide React
+- next-themes, Sonner
+- Data tiruan di `lib/mock-data.ts` (tanpa database)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 3. Instalasi Lokal
+Butuh Node.js 20.9 atau lebih baru.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. `git clone https://github.com/amel-imup/SIAKAD`
+2. `cd SIAKAD`
+3. `npm install`
+4. `npm run dev`
+5. Buka http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Aplikasi ini tidak memerlukan berkas `.env` maupun MySQL.
 
-## Learn More
+## 4. Live Deployment
+Vercel: https://vercel.com/2406122-1918s-projects/siakad
 
-To learn more about Next.js, take a look at the following resources:
+## 5. Pengujian
+Hasil black-box testing ada di [TESTING.md](TESTING.md).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 6. Batasan Sistem
+- Login belum memverifikasi akun dan halaman dashboard belum diproteksi.
+- Perubahan KRS dan nilai hilang saat halaman dimuat ulang.
+- Belum ada registrasi, pemulihan kata sandi, notifikasi, dan pengaturan akun.
